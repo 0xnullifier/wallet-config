@@ -1,6 +1,6 @@
 {
   "network": "mainnet",
-  "version": 26,
+  "version": 27,
   "limits": {
     "bridgeInMaxBalanceUsd": 1232.462
   },
@@ -450,5 +450,9 @@
       "domainName": "Calibur",
       "domainVersion": "1.0.0"
     }
+  },
+  "deposit": {
+    "defaultMode": "connect-wallet",
+    "userSelectable": true
   }
 }
